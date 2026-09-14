@@ -376,7 +376,7 @@ public class ResidentBatchIntegrationTest {
 
         for (int i = 0; i < 3; i++) {
             VariousDbTestHelper.insert(
-                    new BatchIntegrationInput(new Integer(i+1), "異常終了するレコード" + i,"0")
+                    new BatchIntegrationInput(Integer.valueOf(i+1), "異常終了するレコード" + i,"0")
             );
         }
 
